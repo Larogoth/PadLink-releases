@@ -12,10 +12,87 @@
   <header class="site"><img src="icon.png" alt=""><a href="./">PadLink</a></header>
 
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated November 1, 2026</p>
+  <p class="muted">Last updated December 28, 2026</p>
 
-  <p>PadLink turns an iPad or iPhone into a pen tablet, remote and whiteboard for a Windows PC. It runs on your own PC.
-    There is no PadLink server, no account with us, and no analytics or tracking.</p>
+  <p>PadLink is a free classroom whiteboard made by a teacher. This page covers PadLink for Windows, PadLink Go and PadLink
+    in a web browser (padlink-app.github.io), the pages students join on, and getpadlink.com.</p>
+
+  <h2>The short version</h2>
+  <ul>
+    <li>Your boards, class lists and results are kept on your own devices. PadLink has no cloud storage and can't see them.</li>
+    <li>Students don't make accounts or give an email address.</li>
+    <li>Students' own boards are deleted when you close the class, unless you save them. Class walls and some poll answers are
+      kept on your device (see below).</li>
+    <li>There are no ads, no analytics and no tracking in PadLink, and nothing is sold.</li>
+    <li>A small connection server helps devices find each other. Your lesson doesn't pass through it.</li>
+  </ul>
+
+  <h2>What's kept on your devices</h2>
+  <p>On Windows, PadLink keeps these on your PC. In a web browser or PadLink Go, they're kept in that browser's or app's own
+    storage on the device you use.</p>
+  <ul>
+    <li><b>Whiteboards</b>, with the pictures and PDFs you add.</li>
+    <li><b>Class lists</b>: students' names and, if you choose, a team and a seat number. The name picker also
+      remembers who you left out today, until the next day.</li>
+    <li><b>Answers to questions you prepared on a board's pages</b>, with students' names, so a class can pick up where it
+      left off. They stay until you clear them.</li>
+    <li><b>Paired devices, pairing keys and your settings.</b></li>
+    <li><b>On Windows, a small log</b> of when devices connected, to help fix connection problems. It has no names and
+      nothing from your lessons.</li>
+  </ul>
+  <p>While your own paired iPad or iPhone controls the PC, PadLink Go copies the kept poll answers to it, so you can read them
+    there. <b>Remove from this iPad</b> deletes that copy, and so does clearing them on the PC, the next time the two
+    connect.</p>
+  <p>PadLink doesn't upload any of this. If your Documents folder is backed up or synced (to OneDrive, for example), that
+    service copies the PadLink files in it, as it does your other files. Boards and files you share go to whoever you share
+    them with.</p>
+
+  <h2 id="students">Students</h2>
+  <p>PadLink is a tool for teachers to use with their own classes. A student joins in a web browser with the class code, picks
+    their name from your class list, and waits for you to let them in.</p>
+  <ul>
+    <li><b>Boards, team boards, raised hands and hand notes</b> are kept while the class is open and deleted when you close
+      it. On Windows they're only in the PC's memory. In a browser they're also in that browser's storage, so a reload
+      doesn't lose the class. If you never close it, they can't be reopened after
+      12 hours, and they're deleted the next time you open a board there.</li>
+    <li><b>Poll answers</b> are kept in memory, so a class you open again the same day still has its earlier polls. They're
+      forgotten when PadLink closes or a new day starts. Answers to questions you prepared on a board's pages are kept longer
+      (above). The class sees the totals, or the answers without names, unless you choose to show names.</li>
+    <li><b>Class walls are saved in your board.</b> A wall is a page of the board, so students' notes stay on it, and the
+      board remembers who wrote each one. When you save or share that board as a file, PadLink asks whether to take the names
+      off. The notes themselves stay, so check them before you share. Backups, <b>Save all boards as files</b> and boards sent
+      to your own paired devices keep the names.</li>
+    <li><b>Reports you save</b> (students' boards or poll results as a PDF, or results as a CSV file) are ordinary files on
+      your computer. You choose whether they show students' names. They're yours to keep or delete.</li>
+    <li><b>The student's device</b> remembers their name and the class code, so they can get back in if they're disconnected.
+      It forgets them when it learns that the class has ended. It also keeps a random number, so PadLink knows it's the same
+      device. The number says nothing about the student.</li>
+  </ul>
+  <p>PadLink doesn't send anything about students to its developer.</p>
+
+  <h2>How devices connect</h2>
+  <ul>
+    <li><b>Remote mode</b> (on from the start) connects your iPad and students' devices straight to the computer running the
+      class, encrypted from one end to the other.</li>
+    <li><b>The connection server</b> introduces the two sides. It runs on Cloudflare and passes along what they need to find each
+      other, such as their network addresses. While a class is open it also holds the class code and the connection details the
+      code leads to. That record is removed when the class closes, or after 12 hours. It never gets students' names, boards or
+      answers.</li>
+    <li><b>Cloudflare</b> also tells each device its own public internet address, which it needs to connect. Like any internet
+      service, Cloudflare sees the address of each device that contacts it.</li>
+    <li><b>On the same network</b>, devices can also open the PC's own address, for example with Remote mode off. That stays on
+      your network, but it's an ordinary web connection (http) and isn't encrypted.</li>
+  </ul>
+
+  <h2>Websites and updates</h2>
+  <ul>
+    <li><b>PadLink's websites</b> (getpadlink.com, padlink-app.github.io and this one) are hosted by GitHub, which keeps
+      ordinary web-server records, such as visitors' internet addresses. PadLink doesn't add cookies, analytics or tracking.</li>
+    <li><b>On the getpadlink.com homepage</b>, the Buy me a coffee button and the PeerPush badge are pictures loaded from those
+      two companies, so they can see that your browser asked for them.</li>
+    <li><b>Updates:</b> PadLink for Windows checks GitHub for a newer version. GitHub sees that as it would any web visit.</li>
+    <li><b>Web pages you open or capture</b> from PadLink see a visit, as they would from any browser.</li>
+  </ul>
 
   <h2>Google Drive</h2>
   <p>When you choose to add a file from Google Drive, this website opens Google's own file picker. PadLink asks Google
@@ -23,7 +100,7 @@
     or search the rest of your Drive.</p>
   <ul>
     <li>When you pick a file, Google gives this page a short-lived pass (about an hour) for that file. The page hands it
-      straight to PadLink on your own PC, which uses it once to download the file onto your whiteboard and then forgets
+      straight to PadLink on your own device, which uses it once to download the file onto your whiteboard and then forgets
       it. Nothing is stored on this website or sent anywhere else.</li>
     <li>So Google doesn't ask which account to use every time, this page remembers the email address of the Google
       account you last picked a file with. It stays in your own browser: it's never sent to PadLink, this website or
@@ -35,7 +112,7 @@
       PadLink see those files. The list is shown in your browser and isn't kept or sent anywhere; picking from it
       works like picking in Google's picker.</li>
     <li>PadLink never changes, deletes or shares anything in your Drive.</li>
-    <li>Files you add are kept with your whiteboards on your PC (<code>Documents\PadLink Boards</code>), like any other
+    <li>Files you add are kept with your whiteboards on your own device, like any other
       picture or PDF you add.</li>
     <li>You can remove PadLink's access at any time at
       <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
@@ -43,16 +120,6 @@
   <p>PadLink's use and transfer of information received from Google APIs adheres to the
     <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
     including the Limited Use requirements.</p>
-
-  <h2>Other data</h2>
-  <ul>
-    <li><b>Your iPad or iPhone</b> connects straight to your PC on your network, or through Microsoft Dev Tunnels if you
-      turn on Remote mode. The pairing code and remembered devices stay on your PC.</li>
-    <li><b>Whiteboards</b> are saved on your PC.</li>
-    <li><b>Class lists</b> for the name picker are saved on your PC (names only).</li>
-    <li><b>Updates:</b> PadLink checks this project's GitHub releases for a newer version. GitHub sees that request as
-      it would any web visit.</li>
-  </ul>
 
   <h2 id="feedback">Feedback</h2>
   <p><b>Send feedback</b> in PadLink, PadLink Go and on getpadlink.com opens a feedback form (a Google Form). Nothing is
@@ -71,11 +138,28 @@
     <li>To have your feedback deleted, email the address below.</li>
   </ul>
 
+  <h2>Deleting your information</h2>
+  <ul>
+    <li><b>Boards and class lists:</b> delete them in PadLink.</li>
+    <li><b>Kept poll answers:</b> Class tools → Poll → Polls in this board → Clear.</li>
+    <li><b>Saved reports:</b> delete the files. On Windows they're in <code>Documents\PadLink</code>.</li>
+    <li><b>In a browser or PadLink Go:</b> clearing the site's data for padlink-app.github.io removes everything PadLink keeps
+      there, including your boards. Save a backup first if you want to keep them.</li>
+    <li><b>On Windows, everything:</b> deleting the PadLink app leaves your work in place. It's in
+      <code>Documents\PadLink</code>, <code>%LocalAppData%\PadLink</code> and <code>%AppData%\PadLink</code> (and, from older
+      versions, <code>Documents\PadLink Boards</code>).</li>
+    <li><b>Feedback or emails you sent:</b> email the address below.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>When this policy changes, the new version is posted here with a new date at the top.</p>
+
   <h2>Contact</h2>
-  <p>Questions, or to have your feedback deleted: email
-    <a href="mailto:getpadlink@gmail.com">getpadlink@gmail.com</a>. You can also open an issue at
-    <a href="https://github.com/Larogoth/PadLink-releases/issues">github.com/Larogoth/PadLink-releases/issues</a>
-    (anyone can read what you write there).</p>
+  <p>Email <a href="mailto:getpadlink@gmail.com">getpadlink@gmail.com</a> with questions, or to have your feedback deleted. PadLink's
+    developer reads your message and uses it only to answer you and improve PadLink. Please leave out students' names.</p>
+  <p>You can also open an issue at
+    <a href="https://github.com/Larogoth/PadLink-releases/issues">github.com/Larogoth/PadLink-releases/issues</a>. Anyone can read
+    what you write there.</p>
 
   <footer class="site"><a href="./">PadLink</a></footer>
 </main>
